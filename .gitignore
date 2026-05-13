@@ -1,0 +1,28 @@
+# Competition data (never push to GitHub - Zindi/Kaggle rules)
+data/
+submissions/
+
+# CSV files anywhere in the project
+*.csv
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter/Colab checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.token
+
+# Large model files
+*.pkl
+*.joblib
+*.h5
+*.model
